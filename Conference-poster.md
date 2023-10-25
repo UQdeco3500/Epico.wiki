@@ -1,1 +1,1 @@
-<a href="url"><img src="https://github.com/UQdeco3500/Epico/blob/master/exhibit/%E6%88%AA%E5%B1%8F2023-10-26%2008.53.55.png" width="890rem"></a>   
+<a href="url"><img src="https://github.com/UQdeco3500/Epico/blob/master/exhibit/3500poster.png" width="890rem"></a>   
