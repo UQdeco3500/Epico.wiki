@@ -1,1 +1,1 @@
-![Poster](blob:https://github.com/UQdeco3500/Epico/blob/master/design_process/3500poster.pdf)
+![Poster](blob:https://github.com/UQdeco3500/Epico/blob/master/design_process/3500poster.png)
