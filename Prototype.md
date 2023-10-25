@@ -1,2 +1,1 @@
-TODO: Link to the prototype, and instructions for how to deploy and use it, including any login
-credentials;
+Video Link: [https://youtu.be/qVSwAqO5zd8](https://youtu.be/qVSwAqO5zd8)    
