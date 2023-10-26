@@ -1,4 +1,8 @@
-[![Kickstarter Video](https://img.youtube.com/vi/qVSwAqO5zd8/default.jpg)](https://youtu.be/qVSwAqO5zd8)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=qVSwAqO5zd8" target="_blank">
+ <img src="http://img.youtube.com/vi/qVSwAqO5zd8/mqdefault.jpg" alt="Watch the video" width="240" height="180" border="10" />
+</a>
+
+
 **Brochure**:   
 <a href="url"><img src="https://github.com/UQdeco3500/Epico/blob/master/exhibit/booklet1.png" width="790rem"></a>   
 <a href="url"><img src="https://github.com/UQdeco3500/Epico/blob/master/exhibit/booklet2.png" width="790rem"></a>     
